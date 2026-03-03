@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+peft
+bitsandbytes
+sentence-transformers
+faiss-cpu
+numpy
+pandas
